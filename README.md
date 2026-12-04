@@ -2,6 +2,10 @@
   <img src="assets/header.svg" alt="MikroTik CHR Containerized — RouterOS in Docker via QEMU" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://github.com/sponsors/RamezHany"><img src="https://img.shields.io/badge/Sponsor-My%20open%20source-%23EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"/></a>
+</p>
+
 # MikroTik CHR Containerized
 
 MikroTik RouterOS (Cloud Hosted Router / CHR) running inside Docker via QEMU — a **plain vanilla** image built for reproducible deployments.
