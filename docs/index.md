@@ -2,7 +2,7 @@
 
 MikroTik RouterOS (Cloud Hosted Router / CHR) running inside Docker via QEMU.
 
-📦 <!-- mikrotik-downloads:start -->**410 total downloads** (272 [Docker Hub](https://hub.docker.com/r/ramezhany1/mikrotik-chr-containerized) pulls + 138 [GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized) downloads)<!-- mikrotik-downloads:end --> and counting (updated daily).
+📦 <!-- mikrotik-downloads:start -->**410 total downloads** across [Docker Hub](https://hub.docker.com/r/ramezhany1/mikrotik-chr-containerized) and [GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized) combined<!-- mikrotik-downloads:end --> and counting (updated daily).
 
 This project delivers a **plain vanilla** RouterOS CHR environment:
 - The RouterOS binary is downloaded directly from MikroTik's official distribution servers at image build time.
