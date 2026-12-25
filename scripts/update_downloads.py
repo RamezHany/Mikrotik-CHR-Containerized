@@ -49,7 +49,7 @@ def render(docker, ghcr):
     return (
         f"**{total:,} total downloads** across "
         f"[Docker Hub](https://hub.docker.com/r/ramezhany1/mikrotik-chr-containerized) and "
-        f"[GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized) combined"
+        f"[GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized)"
     )
 
 
