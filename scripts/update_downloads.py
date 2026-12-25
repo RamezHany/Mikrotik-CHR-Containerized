@@ -47,9 +47,9 @@ def ghcr_downloads():
 def render(docker, ghcr):
     total = docker + ghcr
     return (
-        f"**{total:,} total downloads** "
-        f"({docker:,} [Docker Hub](https://hub.docker.com/r/ramezhany1/mikrotik-chr-containerized) pulls + "
-        f"{ghcr:,} [GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized) downloads)"
+        f"**{total:,} total downloads** across "
+        f"[Docker Hub](https://hub.docker.com/r/ramezhany1/mikrotik-chr-containerized) and "
+        f"[GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized) combined"
     )
 
 
@@ -71,7 +71,7 @@ def main(paths):
     for path, text in updates.items():
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(text)
-    print(f"mikrotik downloads: docker={docker} ghcr={ghcr} total={total}")
+    print(f"mikrotik downloads: total={total}")
 
 
 if __name__ == "__main__":
