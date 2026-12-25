@@ -22,6 +22,7 @@ Full documentation is available in the [`docs/`](docs/) directory and served via
 
 ## Status
 
+- 📦 <!-- mikrotik-downloads:start -->**410 total downloads** (272 [Docker Hub](https://hub.docker.com/r/ramezhany1/mikrotik-chr-containerized) pulls + 138 [GHCR](https://github.com/RamezHany/Mikrotik-CHR-Containerized/pkgs/container/mikrotik-chr-containerized) downloads)<!-- mikrotik-downloads:end --> and counting (updated daily).
 - ✅ **v1.0.0 released** — the image is published on GHCR and Docker Hub (`7.20.4` and `latest`).
 - ✅ **Tested live on Dokploy** — deployed on a real Dokploy server: RouterOS 7.20.4 boots cleanly, WinBox / WebFig / SSH are reachable, and the configuration persists across redeploys.
 - 🚀 **Official Dokploy template submitted** — [Dokploy/templates PR #1330](https://github.com/Dokploy/templates/pull/1330): the blueprint passed the templates repo validation (all CI checks green) and is awaiting maintainer review.
